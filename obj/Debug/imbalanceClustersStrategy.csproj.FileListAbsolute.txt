@@ -1,0 +1,12 @@
+C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\imbalanceClustersStrategy.csproj.AssemblyReference.cache
+C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\imbalanceClustersStrategy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\imbalanceClustersStrategy.AssemblyInfoInputs.cache
+C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\imbalanceClustersStrategy.AssemblyInfo.cs
+C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\imbalanceClustersStrategy.csproj.CoreCompileInputs.cache
+C:\Quantower\Settings\Scripts\Strategies\imbalanceClustersStrategy\imbalanceClustersStrategy.deps.json
+C:\Quantower\Settings\Scripts\Strategies\imbalanceClustersStrategy\imbalanceClustersStrategy.dll
+C:\Quantower\Settings\Scripts\Strategies\imbalanceClustersStrategy\imbalanceClustersStrategy.pdb
+C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\imbalanceClustersStrategy.dll
+C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\refint\imbalanceClustersStrategy.dll
+C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\imbalanceClustersStrategy.pdb
+C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\ref\imbalanceClustersStrategy.dll
