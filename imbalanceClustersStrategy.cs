@@ -122,7 +122,7 @@ namespace imbalanceClustersStrategy
             }
 
             Log("Strategy running ------------------", StrategyLoggingLevel.Info);
-            CheckForImbalanceMitigation(last.Bid);
+            //CheckForImbalanceMitigation(last.Bid);
 
             // check for stacked imbalances if curr price touches take trades for bearish take buy side
 
@@ -262,8 +262,11 @@ namespace imbalanceClustersStrategy
 
                 if (stackedBullishCount >= this.WindowSize)
                 {
-                    stackedImbalances.Add(new StackedImbalance { time = last.Time, low = low, high = high, isBullish = true, isFilled = false });
-                    Log($"new bearish stacked imbalance added: {last.Time.ToString()} - low: {low} - High : {high}, bull : true", StrategyLoggingLevel.Info);
+                    //stackedImbalances.Add(new StackedImbalance { time = last.Time, low = low, high = high, isBullish = true, isFilled = false });
+                    PlaceMarketOrder(last.Bid, Side.Buy, this.TradeQuantity);
+
+                    Log($"new bullish stacked imbalance added: {last.Time.ToString()} - low: {low} - High : {high}, bull : true", StrategyLoggingLevel.Info);
+
 
                 }
 
@@ -328,7 +331,9 @@ namespace imbalanceClustersStrategy
 
                 if (stackedBearishCount >= this.WindowSize)
                 {
-                    stackedImbalances.Add(new StackedImbalance { time = last.Time, low = lowBear, high = highBear, isBullish = false, isFilled = false });
+                    //stackedImbalances.Add(new StackedImbalance { time = last.Time, low = lowBear, high = highBear, isBullish = false, isFilled = false });
+                    PlaceMarketOrder(last.Bid, Side.Sell, this.TradeQuantity);
+
                     Log("---------->>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<------------");
                     Log($"new bearish stacked imbalance added: {last.Time.ToString()} - low: {lowBear} - High : {highBear}, bull : false", StrategyLoggingLevel.Info);
                 }
@@ -486,7 +491,7 @@ namespace imbalanceClustersStrategy
                 Log("Volume analysis is not ready", StrategyLoggingLevel.Info);
                 return;
             }
-            CheckForImbalanceMitigation(last.Price);
+            //CheckForImbalanceMitigation(last.Price);
 
             // check for stacked imbalances if curr price touches take trades for bearish take buy side
 
@@ -510,7 +515,6 @@ namespace imbalanceClustersStrategy
                     j++;
                     //Log($"Price Level: {price}, BuyVolume: {item.BuyVolume}, SellVolume: {item.SellVolume}, Delta: {item.Delta}", StrategyLoggingLevel.Info);
                 }
-                Log("____________________________________________________________________");
                 Log("__________________________fiding the imbalance ------------------------------");
 
                 // Check for level above
@@ -626,8 +630,9 @@ namespace imbalanceClustersStrategy
 
                 if(stackedBullishCount >= this.WindowSize)
                 {
-                    stackedImbalances.Add(new StackedImbalance { time = last.Time, low = low, high = high, isBullish = true, isFilled = false });
-                    Log($"new bearish stacked imbalance added: {last.Time.ToString()} - low: {low} - High : {high}, bull : true", StrategyLoggingLevel.Info);
+                    //stackedImbalances.Add(new StackedImbalance { time = last.Time, low = low, high = high, isBullish = true, isFilled = false });
+                    PlaceMarketOrder(last.Price, Side.Buy, this.TradeQuantity);
+                    Log($"new bullish stacked imbalance added: {last.Time.ToString()} - low: {low} - High : {high}, bull : true", StrategyLoggingLevel.Info);
 
                 }
 
@@ -692,8 +697,9 @@ namespace imbalanceClustersStrategy
 
                 if (stackedBearishCount >= this.WindowSize)
                 {
-                    stackedImbalances.Add(new StackedImbalance { time = last.Time, low = lowBear, high = highBear, isBullish = false, isFilled = false });
+                    //stackedImbalances.Add(new StackedImbalance { time = last.Time, low = lowBear, high = highBear, isBullish = false, isFilled = false });
                     Log("---------->>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<------------");
+                    PlaceMarketOrder(last.Price, Side.Sell, this.TradeQuantity);
                     Log($"new bearish stacked imbalance added: {last.Time.ToString()} - low: {lowBear} - High : {highBear}, bull : false", StrategyLoggingLevel.Info);
                 }
 

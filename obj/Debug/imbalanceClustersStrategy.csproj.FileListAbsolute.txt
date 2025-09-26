@@ -10,3 +10,4 @@ C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\imbalanceCluster
 C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\refint\imbalanceClustersStrategy.dll
 C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\imbalanceClustersStrategy.pdb
 C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\ref\imbalanceClustersStrategy.dll
+C:\Users\mumar\source\repos\imbalanceClustersStrategy\obj\Debug\imbalanceClustersStrategy.sourcelink.json

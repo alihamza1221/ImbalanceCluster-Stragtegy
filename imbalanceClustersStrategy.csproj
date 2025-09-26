@@ -10,7 +10,7 @@
     <RootNamespace>imbalanceClustersStrategy</RootNamespace>
     <StartAction>Program</StartAction>
     <StartProgram>C:\Quantower\TradingPlatform\v1.144.9\Console.StarterNew.exe</StartProgram>
-    <StartArguments>--address 127.0.0.1 --port 63181</StartArguments>
+    <StartArguments>--address 127.0.0.1 --port 50441</StartArguments>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
     <OutputPath>C:\Quantower\TradingPlatform\v1.144.9\..\..\Settings\Scripts\Strategies\imbalanceClustersStrategy</OutputPath>

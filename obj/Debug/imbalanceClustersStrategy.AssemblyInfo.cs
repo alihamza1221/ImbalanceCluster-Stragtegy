@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("imbalanceClustersStrategy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8bc3ace8f20fdbaf838888c09632833da76a79b5")]
 [assembly: System.Reflection.AssemblyProductAttribute("imbalanceClustersStrategy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("imbalanceClustersStrategy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
